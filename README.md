@@ -12,6 +12,7 @@
 
 ### More of my pull requests
 
+- **Microsoft** — [Handle multiple tool calls in Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners/pull/1588) and [restore MCP progress after reconnects in AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners/pull/834)
 - **GitHub** — [Keep nested Streamlit secrets out of Git](https://github.com/github/gitignore/pull/4991), [preserve Spec Kit step IDs](https://github.com/github/spec-kit/pull/6009) and [keep same-day timestamps in hours](https://github.com/github/relative-time-element/pull/433)
 - **OpenClaw** — [Prevent verified backups from silently skipping folders](https://github.com/openclaw/openclaw/pull/236045)
 - **Notion** — [Handle split line endings in the JavaScript SDK’s agent streams](https://github.com/makenotion/notion-sdk-js/pull/882)
