@@ -4,10 +4,10 @@
 | --- | --- |
 | Awesome Go | [Stopped the MCP server from picking the wrong package when names match](https://github.com/avelino/awesome-go/pull/7077) |
 | React Hook Form | [Preserved submitted values after removing a row with a disabled field](https://github.com/react-hook-form/react-hook-form/pull/14315) |
+| RAGFlow | [Fixed macOS builds for the server and desktop app](https://github.com/infiniflow/ragflow/pull/24540) and [let Python clients list chats without loading messages](https://github.com/infiniflow/ragflow/pull/24351) |
 | Claude-Mem | [Sped up file history](https://github.com/thedotmack/claude-mem/pull/8542) and [cut median folder lookup time from 44.75 to 14.17 ms in a benchmark](https://github.com/thedotmack/claude-mem/pull/8554) |
 | Svelte | [Fixed keyboard accessibility warnings for capture-phase event handlers](https://github.com/sveltejs/svelte/pull/20108) |
 | freeCodeCamp DevDocs | [Kept spaces in searches like “React Native” after a typing pause](https://github.com/freeCodeCamp/devdocs/pull/2851) |
-| RAGFlow | [Added a Python SDK option to list chat sessions without loading every message](https://github.com/infiniflow/ragflow/pull/24351) |
 | Awesome LLM Apps | [Caught misplaced separators in financial CSV amounts](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1720) and [made Graph RAG citations show the relevant passage](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1749) |
 | Awesome Python | [Kept search results stable during text composition](https://github.com/vinta/awesome-python/pull/3470) |
 
