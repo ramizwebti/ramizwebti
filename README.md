@@ -14,5 +14,5 @@
 - **GitHub** — [Keep nested Streamlit secrets out of Git](https://github.com/github/gitignore/pull/4991), [preserve Spec Kit step IDs](https://github.com/github/spec-kit/pull/6009) and [show same-day timestamps in hours](https://github.com/github/relative-time-element/pull/433)
 - **OpenClaw** — [Prevent verified backups from silently skipping folders](https://github.com/openclaw/openclaw/pull/236045)
 - **Vercel** — [Display tool results in AI SDK chat examples](https://github.com/vercel/ai/pull/26940) and [respect the chosen scope in Skills](https://github.com/vercel-labs/skills/pull/3458)
-- **Hugging Face** — [Preserve large IDs in Datasets exports](https://github.com/huggingface/datasets/pull/9439)
+- **Hugging Face** — [Fix tool call counts in the Agents Course](https://github.com/huggingface/agents-course/pull/822) and [preserve large IDs in Datasets exports](https://github.com/huggingface/datasets/pull/9439)
 - **Bootstrap** — [Fix Sass builds in the Webpack and Vite guides](https://github.com/twbs/bootstrap/pull/43853)
