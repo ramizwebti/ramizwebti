@@ -3,6 +3,7 @@
 | Project | What I changed |
 | --- | --- |
 | Awesome Go | [Stopped the MCP server from picking the wrong package when names match](https://github.com/avelino/awesome-go/pull/7077) |
+| React Hook Form | [Preserved submitted values after removing a row with a disabled field](https://github.com/react-hook-form/react-hook-form/pull/14315) |
 | Claude-Mem | [Sped up SQLite file history by loading full records only for the results shown](https://github.com/thedotmack/claude-mem/pull/8542) |
 | Svelte | [Fixed keyboard accessibility warnings for capture-phase event handlers](https://github.com/sveltejs/svelte/pull/20108) |
 | RAGFlow | [Added a Python SDK option to list chat sessions without loading every message](https://github.com/infiniflow/ragflow/pull/24351) |
