@@ -2,6 +2,7 @@
 
 | Project | What I changed |
 | --- | --- |
+| Awesome Go | [Stopped the MCP server from picking the wrong package when names match](https://github.com/avelino/awesome-go/pull/7077) |
 | Claude-Mem | [Sped up SQLite file history by loading full records only for the results shown](https://github.com/thedotmack/claude-mem/pull/8542) |
 | Svelte | [Fixed keyboard accessibility warnings for capture-phase event handlers](https://github.com/sveltejs/svelte/pull/20108) |
 | RAGFlow | [Added a Python SDK option to list chat sessions without loading every message](https://github.com/infiniflow/ragflow/pull/24351) |
@@ -12,12 +13,20 @@
 
 ### More of my pull requests
 
-- **Microsoft** — [Keep PowerPoint titles in MarkItDown](https://github.com/microsoft/markitdown/pull/3199) and [preserve Excel columns with duplicate headers in Data Formulator](https://github.com/microsoft/data-formulator/pull/596)
-- **Microsoft courses** — [Handle multiple tool calls in Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners/pull/1588) and [restore MCP progress after reconnects in AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners/pull/834)
-- **GitHub** — [Keep nested Streamlit secrets out of Git](https://github.com/github/gitignore/pull/4991), [preserve Spec Kit step IDs](https://github.com/github/spec-kit/pull/6009) and [keep same-day timestamps in hours](https://github.com/github/relative-time-element/pull/433)
+- **Microsoft** — [Keep PowerPoint titles in MarkItDown](https://github.com/microsoft/markitdown/pull/3199) and [count failures that Playwright cannot retry](https://github.com/microsoft/playwright/pull/45156)
 - **OpenClaw** — [Prevent verified backups from silently skipping folders](https://github.com/openclaw/openclaw/pull/236045)
+- **Ant Design** — [Speed up searches in large lists while keeping highlights up to date](https://github.com/ant-design/ant-design/pull/60491)
+- **GitHub** — [Keep nested Streamlit secrets out of Git](https://github.com/github/gitignore/pull/4991), [preserve Spec Kit step IDs](https://github.com/github/spec-kit/pull/6009) and [keep same-day timestamps in hours](https://github.com/github/relative-time-element/pull/433)
+
+<details>
+<summary>More fixes for developer tools and AI projects</summary>
+
+- **Microsoft** — [Preserve Excel columns with duplicate headers in Data Formulator](https://github.com/microsoft/data-formulator/pull/596)
+- **Microsoft courses** — [Handle multiple tool calls in Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners/pull/1588) and [restore MCP progress after reconnects in AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners/pull/834)
 - **Notion** — [Handle split line endings in the JavaScript SDK’s agent streams](https://github.com/makenotion/notion-sdk-js/pull/882)
 - **Vercel** — [Display tool results in AI SDK chat examples](https://github.com/vercel/ai/pull/26940) and [respect the chosen scope in Skills](https://github.com/vercel-labs/skills/pull/3458)
 - **Hugging Face** — [Fix tool call counts in the Agents Course](https://github.com/huggingface/agents-course/pull/822) and [preserve large IDs in Datasets exports](https://github.com/huggingface/datasets/pull/9439)
 - **Bootstrap** — [Fix Sass builds in the Webpack and Vite guides](https://github.com/twbs/bootstrap/pull/43853)
 - **freeCodeCamp** — [Let the DevDocs filter match multiword names after a pause](https://github.com/freeCodeCamp/devdocs/pull/2851)
+
+</details>
